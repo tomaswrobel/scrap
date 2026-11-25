@@ -90,7 +90,7 @@ In the worst case, Scrap will not work at all. You'll get non-sensical errors, a
 
 Once you have everything installed, follow these steps:
 
-1. Clone this repository: `git clone https://github.com/tomas-wrobel/scrap.git`
+1. Clone this repository: `git clone https://github.com/tomaswrobel/scrap.git`
 2. Navigate to the project folder: `cd scrap`
 3. Install front-end dependencies: `yarn install`
 4. Open in VS Code: `code .`

@@ -10,25 +10,30 @@
  * @fileoverview Engine's timer utility
  * @copyright Tomáš Wróbel 2026
  */
+type TimerListener = [pid: number, time: number, callback: () => void];
 class Timer {
 	now = Date.now();
-	listeners: [number, number, () => void][] = [];
+	listeners: TimerListener[] = [];
 
-	public reset() {
-		this.now = Date.now();
-
-		for (const data of this.listeners) {
-			window.clearTimeout(data[0]);
-			data[0] = window.setTimeout(data[2], data[1] - (Date.now() - this.now));
-		}
+    private createListener(time: number, callback: () => void): TimerListener {
+        return [
+            window.setTimeout(callback, time - (Date.now() - this.now)),
+            time,
+            callback,
+        ];
 	}
 
-	public whenElapsed(time: number, callback: () => Promise<void>) {
-		this.listeners.push([
-			window.setTimeout(callback, time - (Date.now() - this.now)),
-			time,
-			callback,
-		]);
+	public reset() {
+        this.now = Date.now();
+
+        this.listeners = this.listeners.map(([pid, time, callback]) => {
+            window.clearTimeout(pid);
+            return this.createListener(time, callback);
+        });
+	}
+
+	public whenElapsed(time: number, callback: () => void) {
+		this.listeners.push(this.createListener(time, callback));
 	}
 }
 
