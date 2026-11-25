@@ -7,7 +7,7 @@
  * the official repository at https://github.com/tomaswrobel/scrap.
  *
  * @license MIT
- * @copyright Tomáš Wróbel 2025
+ * @copyright Tomáš Wróbel 2026
  * @fileoverview Typescript → Blockszt
  *
  * This file is responsible for transforming TypeScript code into Blockly

@@ -8,7 +8,7 @@
  *
  * @license MIT
  * @fileoverview Vite config used when bundling engine
- * @copyright Tomáš Wróbel 2025
+ * @copyright Tomáš Wróbel 2026
  */
 import {resolve} from "node:path";
 import {defineConfig} from "vite";

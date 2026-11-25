@@ -8,7 +8,7 @@
  *
  * @license MIT
  * @fileoverview Typed block
- * @copyright Tomáš Wróbel 2025
+ * @copyright Tomáš Wróbel 2026
  *
  * Typed block is inside the variable block or the function block.
  * It serves as a container with own data model.

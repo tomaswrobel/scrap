@@ -4,7 +4,7 @@
  *
  * You should have received a copy of the MIT License, if not, please
  * visit https://opensource.org/licenses/MIT. To verify the code, visit
- * the official repository at https://github.com/tomas-wrobel/scrap.
+ * the official repository at https://github.com/tomaswrobel/scrap.
  *
  * @license MIT [from-monaco-editor]
  * @copyright Microsoft Corporation 2025

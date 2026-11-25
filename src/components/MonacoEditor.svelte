@@ -9,7 +9,7 @@
 	 *
 	 * @license MIT
 	 * @fileoverview Monaco Editor component.
-	 * @copyright Tomáš Wróbel 2025
+	 * @copyright Tomáš Wróbel 2026
 	 */
 	import Worker from "@scrap/monaco-editor/ts.worker.ts?worker";
 	import EditorWorker from "@scrap/monaco-editor/editor.worker.ts?worker";

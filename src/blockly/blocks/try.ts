@@ -8,7 +8,7 @@
  *
  * @license MIT
  * @fileoverview Try mutator
- * @copyright Tomáš Wróbel 2025
+ * @copyright Tomáš Wróbel 2026
  *
  * Try muator is necessary for the try-catch-finally block.
  *

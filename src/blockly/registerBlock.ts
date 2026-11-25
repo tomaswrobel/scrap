@@ -1,3 +1,15 @@
+/**
+ * This file is a part of Scrap, an app for helping to migrate
+ * from block-based programming into text-based programming languages.
+ *
+ * You should have received a copy of the MIT License, if not, please
+ * visit https://opensource.org/licenses/MIT. To verify the code, visit
+ * the official repository at https://github.com/tomaswrobel/scrap.
+ *
+ * @license MIT
+ * @fileoverview Registers a JSON block definition and its code generator
+ * @copyright Tomáš Wróbel 2026
+ */
 import BlocksToCode from "@scrap/code-transformers/blocksToCode";
 import type {BlockDefinition} from "./category";
 import {Order} from "@scrap/types/Order";

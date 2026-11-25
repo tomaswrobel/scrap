@@ -8,7 +8,7 @@
  *
  * @license MIT
  * @fileoverview Engine's Color namespace
- * @copyright Tomáš Wróbel 2025
+ * @copyright Tomáš Wróbel 2026
  */
 export function fromHex(hex: string) {
 	return hex;

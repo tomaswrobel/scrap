@@ -8,7 +8,7 @@
  *
  * @license MIT
  * @fileoverview Common Entity's decorators
- * @copyright Tomáš Wróbel 2025
+ * @copyright Tomáš Wróbel 2026
  */
 import type {SpreadParameters} from "@juvofy/lib/utils/SpreadParameters";
 import Entity from "./entity";

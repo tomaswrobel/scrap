@@ -1,3 +1,15 @@
+/**
+ * This file is a part of Scrap, an app for helping to migrate
+ * from block-based programming into text-based programming languages.
+ *
+ * You should have received a copy of the MIT License, if not, please
+ * visit https://opensource.org/licenses/MIT. To verify the code, visit
+ * the official repository at https://github.com/tomaswrobel/scrap.
+ *
+ * @license MIT [from-monaco-editor]
+ * @fileoverview Just remapped imports.
+ * @copyright Microsoft Corporation 2025
+ */
 export const Kind = {
 	unknown: "",
 	keyword: "keyword",

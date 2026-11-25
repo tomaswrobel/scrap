@@ -8,7 +8,7 @@
  *
  * @license MIT
  * @fileoverview Type block
- * @copyright Tomáš Wróbel 2025
+ * @copyright Tomáš Wróbel 2026
  *
  * Type block is a dropdown with all the types.
  *

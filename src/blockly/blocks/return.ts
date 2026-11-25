@@ -8,7 +8,7 @@
  *
  * @license MIT
  * @fileoverview Defines the return block.
- * @copyright Tomáš Wróbel 2025
+ * @copyright Tomáš Wróbel 2026
  *
  * Return block is not a mutator, but a standalone block.
  *

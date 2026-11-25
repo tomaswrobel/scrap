@@ -8,7 +8,7 @@
  *
  * @license MIT
  * @fileoverview Engine's Sprite
- * @copyright Tomáš Wróbel 2025
+ * @copyright Tomáš Wróbel 2026
  */
 import {assert} from "@juvofy/lib/utils/assert";
 import Costume from "./costume";

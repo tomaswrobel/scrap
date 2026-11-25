@@ -9,7 +9,7 @@
 	 *
 	 * @license MIT
 	 * @fileoverview Output panel component.
-	 * @copyright Tomáš Wróbel 2025
+	 * @copyright Tomáš Wróbel 2026
 	 */
 	import Button from "@juvofy/lib/components/actions/Button";
 	import {documentToString} from "@scrap/utils/documentToString";

@@ -8,7 +8,7 @@
  *
  * @license MIT
  * @fileoverview Helpers for the ESTree produced by oxc
- * @copyright Tomáš Wróbel 2025
+ * @copyright Tomáš Wróbel 2026
  */
 import {ScrapTypes} from "@scrap/blockly/utils/ScrapTypes";
 import type {Check} from "@scrap/types/Check";

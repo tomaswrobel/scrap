@@ -8,7 +8,7 @@
  *
  * @license MIT
  * @fileoverview Property block
- * @copyright Tomáš Wróbel 2025
+ * @copyright Tomáš Wróbel 2026
  *
  * Property block is a block that returns a property of a sprite.
  * It's a dropdown with all the properties (and variables) of a sprite.

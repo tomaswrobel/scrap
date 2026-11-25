@@ -8,7 +8,7 @@
  *
  * @license MIT
  * @fileoverview Entity asset (sound / costume) reactive model compatible with Web File
- * @copyright Tomáš Wróbel 2025
+ * @copyright Tomáš Wróbel 2026
  */
 import path from "path";
 

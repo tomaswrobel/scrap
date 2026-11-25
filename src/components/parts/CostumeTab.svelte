@@ -9,7 +9,7 @@
 	 *
 	 * @license MIT
 	 * @fileoverview Costumes tab component.
-	 * @copyright Tomáš Wróbel 2025
+	 * @copyright Tomáš Wróbel 2026
 	 */
 	import {app} from "@scrap/types/App.svelte";
 	import Tab from "@juvofy/lib/components/navigation/Tab";

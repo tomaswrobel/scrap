@@ -8,7 +8,7 @@
  *
  * @license MIT
  * @fileoverview Engine's timer utility
- * @copyright Tomáš Wróbel 2025
+ * @copyright Tomáš Wróbel 2026
  */
 class Timer {
 	now = Date.now();

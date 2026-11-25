@@ -11,7 +11,7 @@
  *
  * @license MIT
  * @fileoverview WASM entry point
- * @copyright Tomáš Wróbel 2025
+ * @copyright Tomáš Wróbel 2026
  */
 use std::path::Path;
 

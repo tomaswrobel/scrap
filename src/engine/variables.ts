@@ -8,7 +8,7 @@
  *
  * @license MIT
  * @fileoverview Engine's user-created variables utilities
- * @copyright Tomáš Wróbel 2025
+ * @copyright Tomáš Wróbel 2026
  */
 import {Enum} from "@scrap/utils/Enum";
 

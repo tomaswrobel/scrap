@@ -8,7 +8,7 @@
  *
  * @license MIT
  * @fileoverview Engine's entry point
- * @copyright Tomáš Wróbel 2025
+ * @copyright Tomáš Wróbel 2026
  */
 import "./style.css";
 

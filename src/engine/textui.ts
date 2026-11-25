@@ -8,7 +8,7 @@
  *
  * @license MIT
  * @fileoverview Engine's sspeech bubble
- * @copyright Tomáš Wróbel 2025
+ * @copyright Tomáš Wróbel 2026
  */
 import {assert} from "@juvofy/lib/utils/assert";
 import type Sprite from "./sprite";

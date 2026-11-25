@@ -9,7 +9,7 @@
 	 *
 	 * @license MIT
 	 * @fileoverview Painterro component.
-	 * @copyright Tomáš Wróbel 2025
+	 * @copyright Tomáš Wróbel 2026
 	 */
 	import Painterro, {type PainterroOptions} from "painterro";
 	import {untrack} from "svelte";

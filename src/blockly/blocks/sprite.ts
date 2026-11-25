@@ -8,7 +8,7 @@
  *
  * @license MIT
  * @fileoverview Sprite block
- * @copyright Tomáš Wróbel 2025
+ * @copyright Tomáš Wróbel 2026
  *
  * Sprite block is a dropdown with all the sprtes. It
  * should be always a shadow block, and it adapts to

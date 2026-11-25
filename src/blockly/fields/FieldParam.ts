@@ -7,7 +7,7 @@
  * the official repository at https://github.com/tomaswrobel/scrap.
  *
  * @license MIT
- * @copyright Tomáš Wróbel 2025
+ * @copyright Tomáš Wróbel 2026
  * @fileoverview Field for parameters in typed blocks
  *
  * scratch-blocks does this by creating an input with irremovable

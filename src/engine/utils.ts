@@ -8,7 +8,7 @@
  *
  * @license MIT
  * @fileoverview Engine's utilities
- * @copyright Tomáš Wróbel 2025
+ * @copyright Tomáš Wróbel 2026
  */
 export const abort = new AbortController();
 

@@ -8,7 +8,7 @@
  *
  * @license MIT
  * @fileoverview Painterro type definitions
- * @copyright Tomáš Wróbel 2025
+ * @copyright Tomáš Wróbel 2026
  */
 declare module "painterro" {
 	export interface ExportableImage {

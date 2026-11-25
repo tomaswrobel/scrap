@@ -8,7 +8,7 @@
  * the official repository at https://github.com/tomaswrobel/scrap.
  *
  * @license MIT
- * @copyright Tomáš Wróbel 2025
+ * @copyright Tomáš Wróbel 2026
  * @fileoverview Scrap Engine's static types.
  *
  * This file, including this comment, serves as a definition of the

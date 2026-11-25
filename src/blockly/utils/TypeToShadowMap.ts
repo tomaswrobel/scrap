@@ -8,7 +8,7 @@
  *
  * @license MIT
  * @fileoverview Maps Scrap type to its default shadow block.
- * @copyright Tomáš Wróbel 2025
+ * @copyright Tomáš Wróbel 2026
  */
 export const TypeToShadowMap: Record<string, string> = {
 	number: "math_number",

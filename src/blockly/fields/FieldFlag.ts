@@ -8,7 +8,7 @@
  *
  * @license MIT
  * @fileoverview Scratch-like flag icon.
- * @copyright Tomáš Wróbel 2025
+ * @copyright Tomáš Wróbel 2026
  */
 import * as Blockly from "blockly/core";
 import data from "@material-symbols/svg-400/rounded/flag-fill.svg?url&inline";

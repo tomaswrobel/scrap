@@ -9,7 +9,7 @@
 	 *
 	 * @license MIT
 	 * @fileoverview App component.
-	 * @copyright Tomáš Wróbel 2025
+	 * @copyright Tomáš Wróbel 2026
 	 */
 	import {app} from "@scrap/types/App.svelte";
 	import CodePanel from "@scrap/components/parts/CodePanel.svelte";

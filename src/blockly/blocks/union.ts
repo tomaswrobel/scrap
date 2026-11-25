@@ -9,7 +9,7 @@
  *
  * @license MIT
  * @fileoverview Union block
- * @copyright Tomáš Wróbel 2025
+ * @copyright Tomáš Wróbel 2026
  *
  * Union block groups types together. It's a
  * dynamic block with a mutator.

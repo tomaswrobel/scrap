@@ -8,7 +8,7 @@
  *
  * @license MIT
  * @fileoverview A decorator to syntatically simplify registration of fields.
- * @copyright Tomáš Wróbel 2025
+ * @copyright Tomáš Wróbel 2026
  */
 import * as Blockly from "blockly/core";
 

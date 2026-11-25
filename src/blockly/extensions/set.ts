@@ -8,7 +8,7 @@
  *
  * @license MIT
  * @fileoverview Blockly's extension for `set` block
- * @copyright Tomáš Wróbel 2025
+ * @copyright Tomáš Wróbel 2026
  *
  * This extension adds corresponding shadow block to the `value` input
  * when the variable is moved to the `set` block.

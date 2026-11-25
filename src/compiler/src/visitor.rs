@@ -8,7 +8,7 @@
  *
  * @license MIT
  * @fileoverview oxc visitor for transforming Scrap's TypeScript code.
- * @copyright Tomáš Wróbel 2025
+ * @copyright Tomáš Wróbel 2026
  */
 use oxc::{
     allocator::{Allocator, ArenaVec, CloneIn, GetAllocator, IntoIn, TakeIn},

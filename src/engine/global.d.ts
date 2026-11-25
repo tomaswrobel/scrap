@@ -8,7 +8,7 @@
  *
  * @license MIT
  * @fileoverview Custom events typings
- * @copyright Tomáš Wróbel 2025
+ * @copyright Tomáš Wróbel 2026
  */
 import type Messages from "./messages";
 import type Sprite from "./sprite";

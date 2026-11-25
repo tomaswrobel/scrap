@@ -8,7 +8,7 @@
  *
  * @license MIT
  * @fileoverview The list of ScrapTypes.
- * @copyright Tomáš Wróbel 2025
+ * @copyright Tomáš Wróbel 2026
  */
 
 /**

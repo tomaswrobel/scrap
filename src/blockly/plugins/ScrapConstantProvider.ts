@@ -8,7 +8,7 @@
  *
  * @fileoverview Blockly constant provider plugin
  * @license MIT
- * @copyright Tomáš Wróbel 2025
+ * @copyright Tomáš Wróbel 2026
  *
  * This plugin edits the constant provider so:
  *

@@ -8,7 +8,7 @@
  *
  * @license MIT
  * @fileoverview Helper for Sprites' assets
- * @copyright Tomáš Wróbel 2025
+ * @copyright Tomáš Wróbel 2026
  */
 export default class Costume {
 	public width = 0;

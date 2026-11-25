@@ -12,7 +12,7 @@
  *
  * @license MIT
  * @fileoverview String field.
- * @copyright Tomáš Wróbel 2025
+ * @copyright Tomáš Wróbel 2026
  *
  * This file is taken from PXT blockly, with the following modifications:
  * 	- Conversion to TypeScript

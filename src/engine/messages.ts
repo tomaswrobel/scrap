@@ -8,7 +8,7 @@
  *
  * @license MIT
  * @fileoverview Messages utility
- * @copyright Tomáš Wróbel 2025
+ * @copyright Tomáš Wróbel 2026
  */
 class Messages extends EventTarget {
 	listeners: Messages.Listener[] = [];

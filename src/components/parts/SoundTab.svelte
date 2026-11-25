@@ -9,7 +9,7 @@
 	 *
 	 * @license MIT
 	 * @fileoverview Sounds tab component.
-	 * @copyright Tomáš Wróbel 2025
+	 * @copyright Tomáš Wróbel 2026
 	 */
 	import {EntityAsset} from "@scrap/types/EntityAsset.svelte";
 	import Note from "@material-symbols/svg-400/rounded/music_note.svg?icon";

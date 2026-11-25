@@ -8,7 +8,7 @@
  *
  * @license MIT
  * @fileoverview Variable's type.
- * @copyright Tomáš Wróbel 2025
+ * @copyright Tomáš Wróbel 2026
  */
 /**
  * Variable type.

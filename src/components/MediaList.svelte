@@ -9,7 +9,7 @@
 	 *
 	 * @license MIT
 	 * @fileoverview MediaList component.
-	 * @copyright Tomáš Wróbel 2025
+	 * @copyright Tomáš Wróbel 2026
 	 */
 	import type {Snippet} from "svelte";
 	import type {HTMLAttributes} from "svelte/elements";

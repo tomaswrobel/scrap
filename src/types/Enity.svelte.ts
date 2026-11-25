@@ -8,7 +8,7 @@
  *
  * @license MIT
  * @fileoverview Entity reactive model
- * @copyright Tomáš Wróbel 2025
+ * @copyright Tomáš Wróbel 2026
  */
 import * as Blockly from "blockly/core";
 import type JSZip from "jszip";

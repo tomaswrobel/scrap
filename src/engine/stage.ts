@@ -8,7 +8,7 @@
  *
  * @license MIT
  * @fileoverview Engine's stage
- * @copyright Tomáš Wróbel 2025
+ * @copyright Tomáš Wróbel 2026
  */
 import Costumes from "./costumes";
 import {event, method} from "./decorators";

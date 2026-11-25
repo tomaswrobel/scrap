@@ -9,7 +9,7 @@
 	 *
 	 * @license MIT
 	 * @fileoverview Blockly workspace component.
-	 * @copyright Tomáš Wróbel 2025
+	 * @copyright Tomáš Wróbel 2026
 	 */
 	import type {Entity} from "@scrap/types/Enity.svelte";
 	import {Blockly, spriteToolbox, stageToolbox, theme} from "@scrap/blockly";

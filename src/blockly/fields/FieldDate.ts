@@ -9,6 +9,6 @@
  *
  * @license MIT
  * @fileoverview Just re-export
- * @copyright Tomáš Wróbel 2025
+ * @copyright Tomáš Wróbel 2026
  */
 export {FieldDate} from "@blockly/field-date";

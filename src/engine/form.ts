@@ -8,7 +8,7 @@
  *
  * @license MIT
  * @fileoverview Engine's internal utilities for speech bubbles
- * @copyright Tomáš Wróbel 2025
+ * @copyright Tomáš Wróbel 2026
  */
 export const target = new EventTarget();
 

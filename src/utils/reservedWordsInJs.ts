@@ -1,4 +1,16 @@
 /**
+ * This file is a part of Scrap, an app for helping to migrate
+ * from block-based programming into text-based programming languages.
+ *
+ * You should have received a copy of the MIT License, if not, please
+ * visit https://opensource.org/licenses/MIT. To verify the code, visit
+ * the official repository at https://github.com/tomaswrobel/scrap.
+ *
+ * @license MIT
+ * @fileoverview Reserved words in JavaScript
+ * @copyright Tomáš Wróbel 2026
+ */
+/**
  * List of reserved words in JavaScript.
  * This list is based on the ECMAScript specification and
  * includes global objects available in the browser.

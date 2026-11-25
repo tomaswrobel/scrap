@@ -8,7 +8,7 @@
  *
  * @license MIT
  * @fileoverview Builds the list of blocks documented on the /docs page.
- * @copyright Tomáš Wróbel 2025
+ * @copyright Tomáš Wróbel 2026
  *
  * This module is DOM-free on purpose: it only processes the toolbox JSON
  * so it can run inside Astro's server-side frontmatter. The actual rendering

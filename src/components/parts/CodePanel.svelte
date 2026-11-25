@@ -9,7 +9,7 @@
 	 *
 	 * @license MIT
 	 * @fileoverview Code panel component. Shows Blocks and Code tabs, but allows to accept environment-specific tabs as well. Full IDE includes Painterro and Sound editor, while Demo does not.
-	 * @copyright Tomáš Wróbel 2025
+	 * @copyright Tomáš Wróbel 2026
 	 */
 	import {app} from "@scrap/types/App.svelte";
 	import CodeToBlocks from "@scrap/code-transformers/codeToBlocks";

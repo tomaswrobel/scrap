@@ -8,7 +8,7 @@
  *
  * @license MIT
  * @fileoverview Variable type.
- * @copyright Tomáš Wróbel 2025
+ * @copyright Tomáš Wróbel 2026
  */
 import type {Check} from "./Check";
 

@@ -9,7 +9,7 @@
 	 *
 	 * @license MIT
 	 * @fileoverview Card linking to a single category on the /docs overview page.
-	 * @copyright Tomáš Wróbel 2025
+	 * @copyright Tomáš Wróbel 2026
 	 */
 	import Card from "@juvofy/lib/components/display/Card";
 

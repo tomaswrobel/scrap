@@ -8,7 +8,7 @@
  *
  * @license MIT
  * @fileoverview App's global state
- * @copyright Tomáš Wróbel 2025
+ * @copyright Tomáš Wróbel 2026
  */
 import type Dialog from "@juvofy/lib/components/actions/Dialog";
 import {Entity} from "@scrap/types/Enity.svelte";

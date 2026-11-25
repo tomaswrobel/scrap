@@ -8,7 +8,7 @@
  *
  * @license MIT
  * @fileoverview Just re-export
- * @copyright Tomáš Wróbel 2025
+ * @copyright Tomáš Wróbel 2026
  */
 import {FieldAngle, registerFieldAngle} from "@blockly/field-angle";
 

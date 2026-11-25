@@ -8,7 +8,7 @@
  *
  * @license MIT
  * @fileoverview Replace default Blockly variable category
- * @copyright Tomáš Wróbel 2025
+ * @copyright Tomáš Wróbel 2026
  */
 import type * as Blockly from "blockly/core";
 import {app} from "@scrap/types/App.svelte";

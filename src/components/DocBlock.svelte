@@ -9,7 +9,7 @@
 	 *
 	 * @license MIT
 	 * @fileoverview Renders a single, static toolbox block as a mini workspace.
-	 * @copyright Tomáš Wróbel 2025
+	 * @copyright Tomáš Wróbel 2026
 	 */
 	import {Blockly, theme} from "@scrap/blockly";
 

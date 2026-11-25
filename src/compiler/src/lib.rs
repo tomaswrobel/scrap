@@ -8,7 +8,7 @@
  *
  * @license MIT
  * @fileoverview WASM entry point
- * @copyright Tomáš Wróbel 2025
+ * @copyright Tomáš Wróbel 2026
  */
 use serde::Serialize;
 use serde_wasm_bindgen::Serializer;

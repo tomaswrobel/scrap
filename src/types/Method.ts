@@ -8,7 +8,7 @@
  *
  * @license MIT
  * @fileoverview Method type
- * @copyright Tomáš Wróbel 2025
+ * @copyright Tomáš Wróbel 2026
  */
 import type {SpreadParameters} from "./SpreadParameters";
 

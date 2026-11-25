@@ -8,6 +8,6 @@
  *
  * @license MIT
  * @fileoverview Just re-export
- * @copyright Tomáš Wróbel 2025
+ * @copyright Tomáš Wróbel 2026
  */
 export {FieldColourHsvSliders} from "@blockly/field-colour-hsv-sliders";

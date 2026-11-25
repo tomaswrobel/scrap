@@ -8,7 +8,7 @@
  *
  * @license MIT
  * @fileoverview Engine's Scrap namespace
- * @copyright Tomáš Wróbel 2025
+ * @copyright Tomáš Wróbel 2026
  */
 export {submit as answer} from "./form";
 export {default as Sprite} from "./sprite";
