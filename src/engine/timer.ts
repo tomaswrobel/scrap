@@ -15,21 +15,17 @@ class Timer {
 	now = Date.now();
 	listeners: TimerListener[] = [];
 
-    private createListener(time: number, callback: () => void): TimerListener {
-        return [
-            window.setTimeout(callback, time - (Date.now() - this.now)),
-            time,
-            callback,
-        ];
+	private createListener(time: number, callback: () => void): TimerListener {
+		return [window.setTimeout(callback, time - (Date.now() - this.now)), time, callback];
 	}
 
 	public reset() {
-        this.now = Date.now();
+		this.now = Date.now();
 
-        this.listeners = this.listeners.map(([pid, time, callback]) => {
-            window.clearTimeout(pid);
-            return this.createListener(time, callback);
-        });
+		this.listeners = this.listeners.map(([pid, time, callback]) => {
+			window.clearTimeout(pid);
+			return this.createListener(time, callback);
+		});
 	}
 
 	public whenElapsed(time: number, callback: () => void) {

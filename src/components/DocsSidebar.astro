@@ -25,7 +25,7 @@ const {categories, active}: Props = Astro.props;
 ---
 
 <ul
-	class="menu menu-horizontal md:menu-vertical w-full md:w-56 shrink-0 md:sticky md:top-20 bg-base-100 rounded-box"
+	class="max-md:hidden menu menu-horizontal md:menu-vertical w-full md:w-56 shrink-0 md:sticky md:top-20 bg-base-100 rounded-box"
 >
 	<li class="menu-title max-md:hidden">Categories</li>
 	<li class={active === undefined ? "menu-active" : undefined}>

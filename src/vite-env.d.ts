@@ -35,6 +35,11 @@ declare module "*?icon" {
 	export default Icon;
 }
 
+declare module "*?inline-assets" {
+	const css: string;
+	export default css;
+}
+
 declare module "*?shiki";
 
 declare module "*&shiki" {

@@ -18,12 +18,19 @@ import {svgPlugin} from "@juvofy/lib/vite/svgPlugin";
 import wasm from "vite-plugin-wasm";
 import svelte from "@astrojs/svelte";
 import vercel from "@astrojs/vercel";
+import {inlineAssetsPlugin} from "./config/inlineAssetsPlugin.js";
 
 export default defineConfig({
 	adapter: vercel(),
 	integrations: [svelte()],
 	vite: {
-		plugins: [wasm(), tailwindcss(), shikiPlugin(), svgPlugin("icon")],
+		plugins: [
+			inlineAssetsPlugin(),
+			wasm(),
+			tailwindcss(),
+			shikiPlugin(),
+			svgPlugin("icon"),
+		],
 		resolve: {
 			alias: [
 				// The bundler's resolution of @juvofy/lib's `svelte` export condition is
