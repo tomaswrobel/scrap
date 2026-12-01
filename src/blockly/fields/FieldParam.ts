@@ -70,7 +70,10 @@ export class FieldParam extends Blockly.Field<string> {
 			return;
 		}
 
-		if (this.sourceBlock_?.workspace instanceof Blockly.WorkspaceSvg) {
+		if (
+			this.sourceBlock_?.workspace instanceof Blockly.WorkspaceSvg &&
+			!this.sourceBlock_.workspace.isFlyout
+		) {
 			// Gestures are responsible for dragging blocks around.
 			const gesture = this.sourceBlock_.workspace.getGesture(e);
 			// Now, the source block is the block that's being dragged.
