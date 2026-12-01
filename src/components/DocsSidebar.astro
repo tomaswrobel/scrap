@@ -24,8 +24,10 @@ interface Props {
 const {categories, active}: Props = Astro.props;
 ---
 
-<ul class="menu w-56 shrink-0 sticky top-20 self-start bg-base-100 rounded-box">
-	<li class="menu-title">Categories</li>
+<ul
+	class="menu menu-horizontal md:menu-vertical w-full md:w-56 shrink-0 md:sticky md:top-20 bg-base-100 rounded-box"
+>
+	<li class="menu-title max-md:hidden">Categories</li>
 	<li class={active === undefined ? "menu-active" : undefined}>
 		<a href="/docs" aria-current={active === undefined ? "page" : undefined}>
 			<HomeIcon class="size-5 fill-current" />
